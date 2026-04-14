@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tic-tac-toe/static/css/main.acf80c5d.css",
+    "main.js": "/tic-tac-toe/static/js/main.45f7877a.js",
+    "static/js/453.7aaca5b6.chunk.js": "/tic-tac-toe/static/js/453.7aaca5b6.chunk.js",
+    "index.html": "/tic-tac-toe/index.html",
+    "main.acf80c5d.css.map": "/tic-tac-toe/static/css/main.acf80c5d.css.map",
+    "main.45f7877a.js.map": "/tic-tac-toe/static/js/main.45f7877a.js.map",
+    "453.7aaca5b6.chunk.js.map": "/tic-tac-toe/static/js/453.7aaca5b6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.acf80c5d.css",
+    "static/js/main.45f7877a.js"
+  ]
+}
